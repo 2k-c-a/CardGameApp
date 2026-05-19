@@ -1,0 +1,128 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="4dp">
+
+    <!-- 상단: FreeCell + Foundation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginBottom="4dp">
+
+        <!-- Free Cells -->
+        <LinearLayout
+            android:id="@+id/freeCellsContainer"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- 4개의 FreeCell -->
+            <TextView
+                android:id="@+id/freeCell0"
+                style="@style/CardTextStyle"
+                android:layout_width="40dp"
+                android:layout_margin="1dp" />
+            <TextView
+                android:id="@+id/freeCell1"
+                style="@style/CardTextStyle"
+                android:layout_width="40dp"
+                android:layout_margin="1dp" />
+            <TextView
+                android:id="@+id/freeCell2"
+                style="@style/CardTextStyle"
+                android:layout_width="40dp"
+                android:layout_margin="1dp" />
+            <TextView android:id="@+id/freeCell3"
+                style="@style/CardTextStyle"
+                android:layout_width="40dp"
+                android:layout_margin="1dp" />
+        </LinearLayout>
+
+        <!-- Foundations -->
+        <LinearLayout
+            android:id="@+id/foundationContainer"
+            android:layout_width="2dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="horizontal"
+            android:gravity="center">
+
+            <!-- 4개의 Foundation -->
+            <TextView
+                android:id="@+id/foundation0"
+                android:layout_width="40dp"
+                style="@style/CardTextStyle"
+                android:layout_margin="1dp" />
+            <TextView
+                android:id="@+id/foundation1"
+                style="@style/CardTextStyle"
+                android:layout_width="40dp"
+                android:layout_margin="1dp" />
+            <TextView
+                android:id="@+id/foundation2"
+                style="@style/CardTextStyle"
+                android:layout_width="40dp"
+                android:layout_margin="1dp" />
+            <TextView
+                android:id="@+id/foundation3"
+                style="@style/CardTextStyle"
+                android:layout_width="40dp"
+                android:layout_margin="1dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- Tableau: 8열 -->
+    <LinearLayout
+        android:id="@+id/tableauContainer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="horizontal"
+        android:gravity="top"
+        android:padding="1dp"
+        android:baselineAligned="false" />
+
+    <!-- 하단: 버튼 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="4dp">
+
+        <Button
+            android:id="@+id/btnUndo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Undo" />
+
+        <Button
+            android:id="@+id/btnNewGame"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="새 게임"
+            android:layout_marginStart="8dp" />
+
+        <TextView
+            android:id="@+id/tvMoves"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="움직임: 0"
+            android:layout_marginStart="16dp"
+            android:textSize="14sp" />
+
+        <TextView
+            android:id="@+id/tvTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="시간: 00:00"
+            android:textSize="14sp"
+            android:layout_marginStart="12dp" />
+
+    </LinearLayout>
+</LinearLayout>
